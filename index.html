@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Convertidor de Divisas</title>
+</head>
+<body>
+    <header>
+        <h1>Convertidor de Divisas</h1>
+        <p>Convierte entre diferentes monedas</p>
+    </header>
+    
+    <main class="container">
+        <section class="formulario">
+            <form id="forms">
+                <label for="cantidad">Importe</label>
+                <input type="number" id="cantidad" placeholder="Ej: 100" required step="0.01">
+
+                <label for="monedaOrigen">De:</label>
+                <select id="monedaOrigen" required>
+                    <option value="MXN">Peso Mexicano (MXN)</option>
+                    <option value="USD">Dólar Americano (USD)</option>
+                    <option value="EUR">Euro (EUR)</option>
+                    <option value="JPY">Yen Japonés (JPY)</option>
+                </select>
+
+                <label for="monedaDestino">A:</label>
+                <select id="monedaDestino" required>
+                    <option value="USD">Dólar Americano (USD)</option>
+                    <option value="MXN">Peso Mexicano (MXN)</option>
+                    <option value="EUR">Euro (EUR)</option>
+                    <option value="JPY">Yen Japonés (JPY)</option>
+                </select>
+
+                <input type="submit" value="Convertir">
+            </form>
+        </section>
+
+        <section class="resultado">
+            <h2>Resultado de la Conversión</h2>
+            <p id="resumen"></p>
+        </section>
+    </main>
+    
+    <script src="js/scriptDiv.js"></script>
+</body>
+</html>
